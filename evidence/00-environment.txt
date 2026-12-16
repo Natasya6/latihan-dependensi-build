@@ -1,0 +1,5 @@
+OS: MINGW64_NT-10.0-26300 LAPTOP-MEC8NO4N 3.6.6-1cdd4371.x86_64 2026-01-15 22:20 UTC x86_64 Msys
+Node: v20.11.1
+npm: 10.2.4
+Docker: Docker version 29.10.2, build 57d3ebd
+Git: git version 2.53.0.windows.3
