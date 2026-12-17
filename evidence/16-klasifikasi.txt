@@ -1,0 +1,9 @@
+paket | severity | tipe | fix
+body-parser | high | transitive | non-breaking (express@4.22.3)
+cookie | low | transitive | non-breaking (express@4.22.3)
+express | high | direct | non-breaking (express@4.22.3)
+lodash | high | direct | non-breaking (lodash@4.18.1)
+path-to-regexp | high | transitive | non-breaking (express@4.22.3)
+qs | moderate | transitive | non-breaking (express@4.22.3)
+send | low | transitive | non-breaking (express@4.22.3)
+serve-static | low | transitive | non-breaking
