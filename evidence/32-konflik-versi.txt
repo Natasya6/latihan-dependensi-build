@@ -1,0 +1,6 @@
+service-a@1.0.0 C:\Praktikum\latihan-dependensi-build\services\service-a
+└── uuid@3.4.0
+
+service-b@1.0.0 C:\Praktikum\latihan-dependensi-build\services\service-b
+└── uuid@9.0.1
+

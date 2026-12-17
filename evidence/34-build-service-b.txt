@@ -1,0 +1,62 @@
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 161B 0.0s done
+#1 DONE 0.1s
+
+#2 [internal] load metadata for docker.io/library/node:20.11.1-alpine
+#2 DONE 0.6s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 53B done
+#3 DONE 0.0s
+
+#4 [1/5] FROM docker.io/library/node:20.11.1-alpine@sha256:bf77dc26e48ea95fca9d1aceb5acfa69d2e546b765ec2abfb502975f1a2d4def
+#4 resolve docker.io/library/node:20.11.1-alpine@sha256:bf77dc26e48ea95fca9d1aceb5acfa69d2e546b765ec2abfb502975f1a2d4def 0.0s done
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 transferring context: 1.43kB 0.0s done
+#5 DONE 0.1s
+
+#6 [2/5] WORKDIR /app
+#6 CACHED
+
+#7 [3/5] COPY package*.json ./
+#7 DONE 0.0s
+
+#8 [4/5] RUN npm ci --omit=dev
+#8 1.491 npm WARN deprecated uuid@9.0.1: uuid@10 and below is no longer supported.  For ESM codebases, update to uuid@latest.  For CommonJS codebases, use uuid@11 (but be aware this version will likely be deprecated in 2028).
+#8 1.668 
+#8 1.668 added 1 package, and audited 2 packages in 1s
+#8 1.668 
+#8 1.668 1 package is looking for funding
+#8 1.668   run `npm fund` for details
+#8 1.672 
+#8 1.672 1 moderate severity vulnerability
+#8 1.672 
+#8 1.672 To address all issues (including breaking changes), run:
+#8 1.672   npm audit fix --force
+#8 1.672 
+#8 1.672 Run `npm audit` for details.
+#8 1.673 npm notice 
+#8 1.673 npm notice New major version of npm available! 10.2.4 -> 12.2.3
+#8 1.673 npm notice Changelog: <https://github.com/npm/cli/releases/tag/v12.2.3>
+#8 1.673 npm notice Run `npm install -g npm@12.2.3` to update!
+#8 1.673 npm notice 
+#8 DONE 1.7s
+
+#9 [5/5] COPY index.js ./
+#9 DONE 0.1s
+
+#10 exporting to image
+#10 exporting layers
+#10 exporting layers 0.2s done
+#10 exporting manifest sha256:76bafaa74b3d2553e7a13f1f4df124789594c6fdb859c322dca9148f9b718b40 0.0s done
+#10 exporting config sha256:22bfb38faf11a5981baf826ce9a82c62ea463f17dd7bd5547d786217a8580db5 0.0s done
+#10 exporting attestation manifest sha256:ba80bd1b60cd2f93be790e96d733aa6864fdb7e6a33eaca8f515f9c529672a04 0.0s done
+#10 exporting manifest list sha256:50dc2b4ea38a7df55e08636e54417c695d6e14805c2dfe5c2329eb822bc6ebea 0.0s done
+#10 naming to docker.io/library/service-b:1.0.0 done
+#10 unpacking to docker.io/library/service-b:1.0.0
+#10 unpacking to docker.io/library/service-b:1.0.0 0.2s done
+#10 DONE 0.5s
