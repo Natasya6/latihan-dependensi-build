@@ -1,0 +1,5 @@
+.nvmrc:
+20.11.1
+node-version-file di CI:
+20:          node-version-file: '.nvmrc'
+32:          node-version-file: '.nvmrc'
