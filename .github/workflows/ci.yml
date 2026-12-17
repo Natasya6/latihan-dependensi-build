@@ -19,7 +19,7 @@ jobs:
         with:
           node-version-file: '.nvmrc'
           cache: 'npm'
-      - run: npm ci
+      - run: npm install
       - run: npm test
 
   security-audit:
@@ -31,7 +31,7 @@ jobs:
         with:
           node-version-file: '.nvmrc'
           cache: 'npm'
-      - run: npm ci
+      - run: npm install
       - run: npm audit --audit-level=high
 
   docker-build:
