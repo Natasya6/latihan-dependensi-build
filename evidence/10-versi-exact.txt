@@ -1,0 +1,3 @@
+latihan-dependensi-build@1.0.0 C:\Praktikum\latihan-dependensi-build
+└── express@4.18.2
+
