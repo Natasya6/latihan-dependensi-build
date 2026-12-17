@@ -1,0 +1,5 @@
+evidence/11-diff-lock.txt
+evidence/lock-range.json
+services/service-a/package-lock.json
+services/service-b/package-lock.json
+exit: 0
