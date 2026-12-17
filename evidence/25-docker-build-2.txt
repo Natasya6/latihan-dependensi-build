@@ -1,1 +1,45 @@
-ERROR: failed to connect to the docker API at npipe:////./pipe/dockerDesktopLinuxEngine; check if the path is correct and if the daemon is running: open //./pipe/dockerDesktopLinuxEngine: The system cannot find the file specified.
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 382B 0.0s done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/node:20.11.1-alpine
+#2 DONE 1.3s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 67B done
+#3 DONE 0.0s
+
+#4 [internal] load build context
+#4 transferring context: 216B done
+#4 DONE 0.0s
+
+#5 [deps 1/4] FROM docker.io/library/node:20.11.1-alpine@sha256:bf77dc26e48ea95fca9d1aceb5acfa69d2e546b765ec2abfb502975f1a2d4def
+#5 resolve docker.io/library/node:20.11.1-alpine@sha256:bf77dc26e48ea95fca9d1aceb5acfa69d2e546b765ec2abfb502975f1a2d4def 0.0s done
+#5 DONE 0.0s
+
+#6 [deps 3/4] COPY package*.json ./
+#6 CACHED
+
+#7 [deps 4/4] RUN npm ci --omit=dev
+#7 CACHED
+
+#8 [stage-1 3/4] COPY --from=deps /app/node_modules ./node_modules
+#8 CACHED
+
+#9 [deps 2/4] WORKDIR /app
+#9 CACHED
+
+#10 [stage-1 4/4] COPY . .
+#10 CACHED
+
+#11 exporting to image
+#11 exporting layers done
+#11 exporting manifest sha256:4f5b610ec132204a206a9be9b656d7e67f4ed5e6c0db89ab225adf39f6ba24b6 done
+#11 exporting config sha256:2cd7e3df127bdcbacc000ea6ef1ebee3bc17e8cdd61f510b8640a99de4f74b45 done
+#11 exporting attestation manifest sha256:19e601ff4d7f647dfabd051e2f4b34aa9ee83f36a370f23ac2dc6f56a6cdf914 0.0s done
+#11 exporting manifest list sha256:9cc143206747d28dc229f155932645281a5ee1358385b9eb5330bdb99d9fed35 0.0s done
+#11 naming to docker.io/library/latihan-app:1.0.1 done
+#11 unpacking to docker.io/library/latihan-app:1.0.1 0.0s done
+#11 DONE 0.1s

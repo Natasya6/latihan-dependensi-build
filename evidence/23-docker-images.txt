@@ -1,0 +1,2 @@
+IMAGE               ID             DISK USAGE   CONTENT SIZE   EXTRA
+latihan-app:1.0.0   a82105ff462f        206MB           49MB        
